@@ -3,6 +3,7 @@
 Eine App für Licht, Rollläden, Heizung, Bewässerung, Kameras und Rauchmelder. Sie läuft im Browser auf Handy, Tablet und Computer. Die Zentrale ist [Home Assistant](https://www.home-assistant.io/): Dort werden die Geräte verbunden, die App zeigt und steuert sie.
 
 - **[Einrichtung Schritt für Schritt](docs/EINRICHTUNG.md)**
+- [Erst einmal auf dem Mac ausprobieren](docs/MAC-TEST.md)
 - [Prompt, nach dem die App gebaut ist](docs/PROMPT.md)
 
 ## Was die App kann
